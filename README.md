@@ -25,7 +25,7 @@
 
 打包好的单文件程序可在 Releases 页面下载：
 
-[下载 SOCKS5代理扫描工具 v2.0.exe](https://github.com/bbzgcb/socks5-proxy-scanner/releases/download/v2.0/SOCKS5%E4%BB%A3%E7%90%86%E6%89%AB%E6%8F%8F%E5%B7%A5%E5%85%B7%20v2.0.exe)
+[下载 SOCKS5-Proxy-Scanner-v2.0.exe](https://github.com/bbzgcb/socks5-proxy-scanner/releases/download/v2.0/SOCKS5-Proxy-Scanner-v2.0.exe)
 
 - 双击运行即可，内置 `proxy.exe` 引擎，无需安装 Python。
 - 单文件 exe 首次启动需解压运行库，等待数秒属正常现象。
