@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+.venv/
+.env
+
+# Build outputs
+build/
+dist/
+release/
+exetest*/
+shots/
+
+# Local test environment & tools
+testbed/
+tools/
+*.log
+
+# Old binaries / reverse-engineering artifacts
+scan_v11.exe
+scan_v11.exe_extracted/
+decomp_err.txt
+decomp_main.py
+parse_dis.txt
+proxy_strings_cjk.txt
+
+# Engine binary (not distributed in source tree)
+/proxy.exe
